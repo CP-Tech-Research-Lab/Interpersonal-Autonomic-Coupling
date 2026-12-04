@@ -1,29 +1,63 @@
-This repository contains the datasets and R scripts required to reproduce the results presented in the paper. 
-The analysis is divided into two main physiological modalities: EDA and HRV.
+# Interpersonal Autonomic Coupling Profiles Distinguish Social Transmission from Common-Input Synchrony
 
-Directory Structure
-The repository is organized into two main folders: /EDA and /HRV. Each folder contains:
+This repository contains the datasets and analysis scripts (R and MATLAB) required to reproduce the statistical analyses, robustness checks, surrogate tests, and manipulation checks reported in the manuscript:
 
-1. Data Tables
-DATA_EDA / DATA_HRV: CSV files containing the calculated DC and its predictors.
+> **Interpersonal autonomic coupling profiles distinguish social transmission from common-input synchrony**  
+> Martina De Marinis, Andrea Gargano, Francesco Bossi, Sergio Frumento, Alejandro Callara, Enzo Pasquale Scilingo, Alberto Greco  
+> *Department of Information Engineering, University of Pisa, Pisa, Italy*
 
-2. Statistical Analysis (Scripts)
-LMER_EDA / LMER_HRV: R scripts for the Linear Mixed-Effects Models (Model 1 and Model 2).
+The computed Directed Coherence (DC) metrics and minimal datasets are archived on Figshare (`https://doi.org/10.6084/m9.figshare.35160169`), and the experimental design and hypotheses were preregistered on OSF (`https://doi.org/10.17605/OSF.IO/5YNVJ`).
 
-Note on Performance: These scripts are optimized for fast compilation. They utilize pre-calculated pairwise comparison results to avoid lengthy computation times.
+---
 
-EDA_PAIRWISE_COMPARISONS / HRV_PAIRWISE_COMPARISONS: Original scripts used to generate the post-hoc pairwise comparisons for Experimental Conditions and Genders. Running these scripts from scratch may require significant computational time.
+## Repository Structure
 
-3. Pre-saved Results
-For faster reproduction of the LMER models, we provide the following pre-saved outputs:
+```text
+├── EDA/
+│   ├── DATA_EDA.csv
+│   ├── LMER_EDA.R
+│   ├── Condition_Comparisons.R
+│   ├── EDA_PAIRWISE_CONDITION.rds
+│   ├── results_mod1_fixed_effects.rds
+│   ├── results_mod3_fixed_effects.rds
+│   ├── results_mod5_fixed_effects.rds
+│   └── Supplementary Analysis/
+│       ├── DATA_EDA.csv
+│       ├── FLIPPED_AND_ORIGINAL.csv
+│       ├── SNR_cvxEDA.csv
+│       ├── variance.csv
+│       ├── Surrogate_Testing_EDA.csv
+│       ├── Surrogate_Testing_EDA.m
+│       ├── Pre_Registered_Mod3.R
+│       ├── Robustness_Analysis.R
+│       ├── Sender_Observer_Diagnosis.R
+│       ├── EDA_PAIRWISE_CONDITION.rds
+│       ├── results_prereg_mod3.rds
+│       └── results_posthoc_mod3.rds
+│
+├── HRV/
+│   ├── DATA_HRV.csv
+│   ├── LMER_HRV.R
+│   ├── results_mod2_fixed_effects.rds
+│   ├── results_mod4_fixed_effects.rds
+│   ├── results_mod6_fixed_effects.rds
+│   └── Supplementary Analysis/
+│       ├── DATA_HRV.csv
+│       ├── SURROGATE_HF_HRV.csv
+│       ├── Surrogate_Testing_HRV.m
+│       ├── PostHoc_Mod2.R
+│       ├── Pre_Registered_Mod2_Mod4.R
+│       ├── results_HRV_condition.rds
+│       ├── results_HRV_directed_sex.rds
+│       ├── results_prereg_mod2.rds
+│       ├── results_prereg_mod4.rds
+│       └── results_posthoc_mod4.rds
+│
+└── Manipulation Check/
+    ├── AV_table.csv
+    └── Manipulation Check.R
+```
 
-results_EDA: Post-hoc results for EDA Condition effects.
-
-results_HRV_condition: Post-hoc results for HRV Condition effects.
-
-results_HRV_genders: Post-hoc results for EDA Gender effects.
-
-Instructions for Use
-Fast Replication: To verify the main LMER results and generate the summary tables, run LMER_EDA.R or LMER_HRV.R. These will automatically load the pre-saved results.
-
-Full Computation: To re-calculate the bootstrap-based pairwise comparisons, refer to the _PAIRWISE_COMPARISONS scripts. Note that this process is computationally intensive.
+  year    = {2026}
+}
+```
