@@ -56,8 +56,4 @@ The computed Directed Coherence (DC) metrics and minimal datasets are archived o
 └── Manipulation Check/
     ├── AV_table.csv
     └── Manipulation Check.R
-```
 
-  year    = {2026}
-}
-```
