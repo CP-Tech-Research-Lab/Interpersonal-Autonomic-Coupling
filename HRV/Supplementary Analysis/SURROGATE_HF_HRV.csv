@@ -1,0 +1,289 @@
+IPCC,SURROGATE,ID,CONDITION
+0.0812461584370682,Original,1,Observing
+0.0240338717411387,Original,2,Observing
+0.0691456559151097,Original,3,Observing
+0.0557731691488044,Original,4,Observing
+0.0582310460035099,Original,5,Observing
+0.0459754489390683,Original,6,Observing
+0.0336305858557755,Original,7,Observing
+0.061426033858835,Original,8,Observing
+0.0377527744600668,Original,9,Observing
+0.151955159191755,Original,10,Observing
+0.0299262039629668,Original,11,Observing
+0.0610842598395296,Original,12,Observing
+0.0275048594369359,Original,13,Observing
+0.0425515425710684,Original,14,Observing
+0.0553246856359214,Original,15,Observing
+0.0759679334521578,Original,16,Observing
+0.0621384226920333,Original,17,Observing
+0.047159072983908,Original,18,Observing
+0.0467634723990351,Original,19,Observing
+0.0590324515109713,Original,20,Observing
+0.0515192056650546,Original,21,Observing
+0.0335252719366795,Original,22,Observing
+0.0679686690282923,Original,23,Observing
+0.0528366018755912,Original,24,Observing
+0.0284769901370217,Original,25,Observing
+0.0465540275908744,Original,26,Observing
+0.0632771901527588,Original,27,Observing
+0.0440760962396415,Original,28,Observing
+0.0871180114362881,Original,29,Observing
+0.103641916074261,Original,30,Observing
+0.142435733401558,Original,31,Observing
+0.0629191635116139,Original,32,Observing
+0.0440237628295102,Original,33,Observing
+0.0460569554073619,Original,34,Observing
+0.0253218362844198,Original,35,Observing
+0.0459806710663511,Original,36,Observing
+0.0299598187214219,Original,37,Observing
+0.0445292962945758,Original,38,Observing
+0.058483027675963,Original,39,Observing
+0.0411738824591803,Original,40,Observing
+0.0281514339357498,Original,41,Observing
+0.0487129568135793,Original,42,Observing
+0.0551536203789911,Original,43,Observing
+0.0503402636283123,Original,44,Observing
+0.0251832882388595,Original,45,Observing
+0.0609035256975201,Original,46,Observing
+0.095579504992129,Original,47,Observing
+0.0408856880846884,Original,48,Observing
+0.0545059169590492,Original,1,Sending
+0.0451190582129195,Original,2,Sending
+0.0680228232350558,Original,3,Sending
+0.0316835361387387,Original,4,Sending
+0.0856222272824968,Original,5,Sending
+0.0591178007434588,Original,6,Sending
+0.0247955021005733,Original,7,Sending
+0.0996331460879979,Original,8,Sending
+0.0732007213338018,Original,9,Sending
+0.03721277012673,Original,10,Sending
+0.0344403284805248,Original,11,Sending
+0.0501737542944833,Original,12,Sending
+0.0161516019934605,Original,13,Sending
+0.0535300106373399,Original,14,Sending
+0.037084677473566,Original,15,Sending
+0.0484417048932461,Original,16,Sending
+0.0591075098826427,Original,17,Sending
+0.0402363931846492,Original,18,Sending
+0.0675040034279649,Original,19,Sending
+0.0740893083345418,Original,20,Sending
+0.0741980567998932,Original,21,Sending
+0.0569598775611715,Original,22,Sending
+0.0273036370095924,Original,23,Sending
+0.0285816550778842,Original,24,Sending
+0.0272193984506435,Original,25,Sending
+0.0304691582474312,Original,26,Sending
+0.0849522586799408,Original,27,Sending
+0.0897821818989072,Original,28,Sending
+0.0409904537649967,Original,29,Sending
+0.0371540832974083,Original,30,Sending
+0.0395035439035758,Original,31,Sending
+0.094224293582062,Original,32,Sending
+0.0757936413955196,Original,33,Sending
+0.0249828672006653,Original,34,Sending
+0.0358597123891844,Original,35,Sending
+0.0706036751086253,Original,36,Sending
+0.0305547962499091,Original,37,Sending
+0.0468185403723084,Original,38,Sending
+0.0418884322113912,Original,39,Sending
+0.0513166975921465,Original,40,Sending
+0.096304327973866,Original,41,Sending
+0.0399278127936837,Original,42,Sending
+0.057473929720991,Original,43,Sending
+0.022921913808055,Original,44,Sending
+0.0386567659072473,Original,45,Sending
+0.0334773906896788,Original,46,Sending
+0.0979751157115245,Original,47,Sending
+0.0313008914566167,Original,48,Sending
+0.170004969257135,Original,1,Paired Watching
+0.0721074042793791,Original,2,Paired Watching
+0.0738803894154049,Original,3,Paired Watching
+0.0764414039838766,Original,4,Paired Watching
+0.0873523481901391,Original,5,Paired Watching
+0.0382804132956692,Original,6,Paired Watching
+0.0956217916639262,Original,7,Paired Watching
+0.0539060722452148,Original,8,Paired Watching
+0.0465106933309962,Original,9,Paired Watching
+0.0214966667236702,Original,10,Paired Watching
+0.0777893733359692,Original,11,Paired Watching
+0.066486447350295,Original,12,Paired Watching
+0.128022169206803,Original,13,Paired Watching
+0.0896909448929493,Original,14,Paired Watching
+0.0386576522574663,Original,15,Paired Watching
+0.0256562485306948,Original,16,Paired Watching
+0.0411182798786869,Original,17,Paired Watching
+0.0339603707835252,Original,18,Paired Watching
+0.0513851731499364,Original,19,Paired Watching
+0.0801567172581382,Original,20,Paired Watching
+0.0488416797225127,Original,21,Paired Watching
+0.0636752994322519,Original,22,Paired Watching
+0.0797744583612438,Original,23,Paired Watching
+0.0773094408631386,Original,24,Paired Watching
+0.0829532620476224,Original,25,Paired Watching
+0.0758022452465293,Original,26,Paired Watching
+0.158221211130487,Original,27,Paired Watching
+0.0724165326830291,Original,28,Paired Watching
+0.0641600488369823,Original,29,Paired Watching
+0.0496115266776515,Original,30,Paired Watching
+0.0773081875463256,Original,31,Paired Watching
+0.0442215063582918,Original,32,Paired Watching
+0.0451442614580236,Original,33,Paired Watching
+0.0551345672696944,Original,34,Paired Watching
+0.0304543651721845,Original,35,Paired Watching
+0.0316199135696922,Original,36,Paired Watching
+0.0502898998678282,Original,37,Paired Watching
+0.0509077017276341,Original,38,Paired Watching
+0.0308119304387469,Original,39,Paired Watching
+0.0548057400593866,Original,40,Paired Watching
+0.0734156974925044,Original,41,Paired Watching
+0.0568733112629305,Original,42,Paired Watching
+0.0530495675005426,Original,43,Paired Watching
+0.0744039211050226,Original,44,Paired Watching
+0.0223316211954877,Original,45,Paired Watching
+0.0188845323626861,Original,46,Paired Watching
+0.0386270038985584,Original,47,Paired Watching
+0.0376462299473341,Original,48,Paired Watching
+0.072807197928782,Surrogate,1,Observing
+0.0722023275664501,Surrogate,2,Observing
+0.0339669596473796,Surrogate,3,Observing
+0.0531135097833037,Surrogate,4,Observing
+0.0419453655662328,Surrogate,5,Observing
+0.0572078896093734,Surrogate,6,Observing
+0.0477710406775487,Surrogate,7,Observing
+0.075247357161792,Surrogate,8,Observing
+0.0454591697485682,Surrogate,9,Observing
+0.20140143797837,Surrogate,10,Observing
+0.0454795869222385,Surrogate,11,Observing
+0.0606216987122302,Surrogate,12,Observing
+0.0410514493323351,Surrogate,13,Observing
+0.0775407193276816,Surrogate,14,Observing
+0.0362637211015662,Surrogate,15,Observing
+0.0966705063995972,Surrogate,16,Observing
+0.0551432942055495,Surrogate,17,Observing
+0.0553457454481069,Surrogate,18,Observing
+0.0512033190266044,Surrogate,19,Observing
+0.0931168044719791,Surrogate,20,Observing
+0.0581792538904281,Surrogate,21,Observing
+0.0584577193511689,Surrogate,22,Observing
+0.0411110033483869,Surrogate,23,Observing
+0.0570061421216607,Surrogate,24,Observing
+0.0316814484562485,Surrogate,25,Observing
+0.0649516595528076,Surrogate,26,Observing
+0.0583850888113368,Surrogate,27,Observing
+0.0691380979835203,Surrogate,28,Observing
+0.063052047661691,Surrogate,29,Observing
+0.0844967413455368,Surrogate,30,Observing
+0.0954479063859472,Surrogate,31,Observing
+0.0693687568803563,Surrogate,32,Observing
+0.0584844536928054,Surrogate,33,Observing
+0.0577592870767158,Surrogate,34,Observing
+0.046284704671312,Surrogate,35,Observing
+0.0719106925173291,Surrogate,36,Observing
+0.0584695704475708,Surrogate,37,Observing
+0.0587453841624801,Surrogate,38,Observing
+0.0394994660409526,Surrogate,39,Observing
+0.0423498566757975,Surrogate,40,Observing
+0.0621761003462399,Surrogate,41,Observing
+0.0571319121164962,Surrogate,42,Observing
+0.0573695081857095,Surrogate,43,Observing
+0.0728290233657978,Surrogate,44,Observing
+0.0711121452997005,Surrogate,45,Observing
+0.0590176427408852,Surrogate,46,Observing
+0.0444012590713795,Surrogate,47,Observing
+0.0578102236700945,Surrogate,48,Observing
+0.0735759960165492,Surrogate,1,Sending
+0.0620121069191288,Surrogate,2,Sending
+0.0529232061129023,Surrogate,3,Sending
+0.030236401720937,Surrogate,4,Sending
+0.0422877439789934,Surrogate,5,Sending
+0.0443169276698968,Surrogate,6,Sending
+0.0973508820980933,Surrogate,7,Sending
+0.0450251506307162,Surrogate,8,Sending
+0.0569172121369465,Surrogate,9,Sending
+0.105371321490781,Surrogate,10,Sending
+0.0728001543746016,Surrogate,11,Sending
+0.0406752326209488,Surrogate,12,Sending
+0.0675937471775407,Surrogate,13,Sending
+0.0537496399468744,Surrogate,14,Sending
+0.060046991061711,Surrogate,15,Sending
+0.0558406029644979,Surrogate,16,Sending
+0.0595143813985458,Surrogate,17,Sending
+0.0436601657475873,Surrogate,18,Sending
+0.0839790104264928,Surrogate,19,Sending
+0.0680938627943433,Surrogate,20,Sending
+0.0667092872612142,Surrogate,21,Sending
+0.0456198937480877,Surrogate,22,Sending
+0.0481715799318807,Surrogate,23,Sending
+0.0428883941374103,Surrogate,24,Sending
+0.0522832879803707,Surrogate,25,Sending
+0.0386872146675619,Surrogate,26,Sending
+0.0862995368764712,Surrogate,27,Sending
+0.0460872440798405,Surrogate,28,Sending
+0.0802244385276764,Surrogate,29,Sending
+0.0528426151008762,Surrogate,30,Sending
+0.129490027901698,Surrogate,31,Sending
+0.0549845295702607,Surrogate,32,Sending
+0.0582712182564971,Surrogate,33,Sending
+0.0496094622191743,Surrogate,34,Sending
+0.0880067123900236,Surrogate,35,Sending
+0.0340959754898714,Surrogate,36,Sending
+0.0712634508897406,Surrogate,37,Sending
+0.048150770839745,Surrogate,38,Sending
+0.0579133056967597,Surrogate,39,Sending
+0.0338738386471474,Surrogate,40,Sending
+0.0649699854649805,Surrogate,41,Sending
+0.0513748593880556,Surrogate,42,Sending
+0.0571561033246841,Surrogate,43,Sending
+0.0582749840999037,Surrogate,44,Sending
+0.0729457324405846,Surrogate,45,Sending
+0.0623862421019851,Surrogate,46,Sending
+0.0455731691179856,Surrogate,47,Sending
+0.0529698014780232,Surrogate,48,Sending
+0.0615162937501828,Surrogate,1,Paired Watching
+0.0871873307523251,Surrogate,2,Paired Watching
+0.0379469323384231,Surrogate,3,Paired Watching
+0.0635703900959857,Surrogate,4,Paired Watching
+0.0479081059617702,Surrogate,5,Paired Watching
+0.0606760680216164,Surrogate,6,Paired Watching
+0.0531392414995387,Surrogate,7,Paired Watching
+0.0841433006230786,Surrogate,8,Paired Watching
+0.0434283750756034,Surrogate,9,Paired Watching
+0.0448709926248646,Surrogate,10,Paired Watching
+0.0538101620567491,Surrogate,11,Paired Watching
+0.0847964883990752,Surrogate,12,Paired Watching
+0.0692984561605691,Surrogate,13,Paired Watching
+0.0989562399644592,Surrogate,14,Paired Watching
+0.0419506918864955,Surrogate,15,Paired Watching
+0.0640354591685582,Surrogate,16,Paired Watching
+0.0601546981590131,Surrogate,17,Paired Watching
+0.0640357676177246,Surrogate,18,Paired Watching
+0.0610004501879874,Surrogate,19,Paired Watching
+0.107013949672933,Surrogate,20,Paired Watching
+0.0588248505214305,Surrogate,21,Paired Watching
+0.0859458056851839,Surrogate,22,Paired Watching
+0.0501188059061184,Surrogate,23,Paired Watching
+0.0922157257280823,Surrogate,24,Paired Watching
+0.0452414893087881,Surrogate,25,Paired Watching
+0.070679630818479,Surrogate,26,Paired Watching
+0.0531142791021037,Surrogate,27,Paired Watching
+0.0989395682843184,Surrogate,28,Paired Watching
+0.0452187688460744,Surrogate,29,Paired Watching
+0.0664397578445106,Surrogate,30,Paired Watching
+0.0588263210427242,Surrogate,31,Paired Watching
+0.08096272599285,Surrogate,32,Paired Watching
+0.0476017798180739,Surrogate,33,Paired Watching
+0.0640990012134052,Surrogate,34,Paired Watching
+0.0463579791253241,Surrogate,35,Paired Watching
+0.0679170604695781,Surrogate,36,Paired Watching
+0.0532902231571296,Surrogate,37,Paired Watching
+0.0503541336958684,Surrogate,38,Paired Watching
+0.0410852423839128,Surrogate,39,Paired Watching
+0.0548753310224812,Surrogate,40,Paired Watching
+0.0635843340051334,Surrogate,41,Paired Watching
+0.0789909392830946,Surrogate,42,Paired Watching
+0.0433592409534347,Surrogate,43,Paired Watching
+0.0695217278035963,Surrogate,44,Paired Watching
+0.0414257557917832,Surrogate,45,Paired Watching
+0.0478716070740812,Surrogate,46,Paired Watching
+0.0589729003695439,Surrogate,47,Paired Watching
+0.0643794733087822,Surrogate,48,Paired Watching
